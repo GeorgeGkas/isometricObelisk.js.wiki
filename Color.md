@@ -5,7 +5,7 @@ Last method that allows to define the style of your primitive is the color(). In
 To “paint” your object you should call the `color()` method. In it's simple form, the color method takes as parameter a string with hexadecimal color value, just like in css.
 Consider the bellow pyramid:
 
-img
+![Default Pyramid primitive color](https://raw.githubusercontent.com/GeorgeGks/isometricObelisk.js/master/assets/wiki_images/Selection_006.png)
 
 To paint it with a nice pink color, we use hexadecimal values started with `#` (sharp) letter.
 Let's create a pyramid primitive positioned in the start point with pink color. We execute the method like this:
@@ -14,7 +14,7 @@ Let's create a pyramid primitive positioned in the start point with pink color. 
 _isometric.pyramid().position().color('#FF5F6D').render();
 ```
 
-img
+![Pink Pyramid Primitive](https://raw.githubusercontent.com/GeorgeGks/isometricObelisk.js/master/assets/wiki_images/Selection_012.png)
 
 
 And now our shape is PINK!
@@ -23,7 +23,7 @@ And now our shape is PINK!
 
 ###Advance
 
-img
+![slopeEast](https://raw.githubusercontent.com/GeorgeGks/isometricObelisk.js/master/assets/wiki_images/side-854365.png)
 
 Let's consider the situation where you want each side of a primitive to have a different color value. In `obelisk.js` this feature is somewhat hidden, as there is nowhere in the official documentation.
 
