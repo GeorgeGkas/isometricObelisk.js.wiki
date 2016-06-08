@@ -1,5 +1,7 @@
 ##Welcome to the isometricObelisk.js wiki!
 
+<img width="300" height="300" src="https://i.imgur.com/szGmEA8.png"></img>
+
 **Important**: _This documentation is meant for users. It takes about **20 minutes **to understand the hole point which are represented clearly in each section._
 
 ###Preface
