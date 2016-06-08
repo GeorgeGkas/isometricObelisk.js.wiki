@@ -1,1 +1,7 @@
-Welcome to the isometricObelisk.js wiki!
+##Welcome to the isometricObelisk.js wiki!
+
+**Important**: _This documentation is meant for users. It takes about **20 minutes **to understand the hole point which are represented clearly in each section._
+
+###Preface
+
+It was kind of hard for me to write a well defined documentation without the need of any advance knowledge.  To fully understand this module, read this document, chapter after chapter, from start to end, at least one time. When you'll get the basic ideas go straight to appendix C to see some examples. Then read again whatever chapter you need to master this module. Don't miss appendix A that represent illustrated properties used by the methods of this add-on.
