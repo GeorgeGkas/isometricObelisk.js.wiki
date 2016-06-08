@@ -11,6 +11,7 @@
 ***
 [Appendix A](https://github.com/GeorgeGks/isometricObelisk.js/wiki/Appendix-A)   
 [Appendix B](https://github.com/GeorgeGks/isometricObelisk.js/wiki/Appendix-B)   
+[Appendix C - Examples Usage](https://github.com/GeorgeGks/isometricObelisk.js/wiki/Appendix-C)   
 
 ***
 [Contributions](https://github.com/GeorgeGks/isometricObelisk.js/wiki/Contributions)   
