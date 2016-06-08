@@ -1,6 +1,6 @@
 In isometricObelisk, as well as in obelisk.js, we take advantage of isometric 3D coordinate system which is defined like this:
 
-img
+![3D Coordinate Space](https://raw.githubusercontent.com/GeorgeGks/isometricObelisk.js/master/assets/wiki_images/3d_coordinate.gif)
 
 Recall the information from First moves section.  All the shapes have a start point, the coordinates you passed in the constructor. To be able to place your primitive somewhere (even in the start position) you have to call the `position()` method. This method also accepts an object with the following keys as parameter:
 
