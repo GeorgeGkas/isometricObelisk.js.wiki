@@ -2,5 +2,5 @@ Primitives are basic geometric shapes such as cube and pyramid. Due to the pixel
 
 The available primitives are shown bellow:
 
-imge
+![](https://raw.githubusercontent.com/GeorgeGks/isometricObelisk.js/master/assets/wiki_images/isometric_shapes.png)
 
