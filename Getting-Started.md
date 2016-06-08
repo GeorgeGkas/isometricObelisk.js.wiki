@@ -1,6 +1,4 @@
-#Getting Started
-
-##Installation
+###Installation
 
 Simply include isometricObelisk.js, (located under **build** folder in main project page) to your project:
 
@@ -18,7 +16,7 @@ Simply include isometricObelisk.js, (located under **build** folder in main proj
 >var obelisk = require('isometricObelisk.js');
 >```
 
-##First moves
+###First moves
 
 You interface to the isometricObelisk functionality through an instance of the isometricObelisk class:
 
