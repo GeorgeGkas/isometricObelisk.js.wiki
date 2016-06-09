@@ -28,7 +28,7 @@ var _isometric = new isometricObelisk({`
 });
 ```
 
-Here we create an example class instance called `_isometric`. The constructor take as parameter an object with the bellow keys:
+Here we create an example class instance called `_isometric`. The constructor takes as parameter an object with the bellow keys:
 
 ```javascript
 canvasId: String('id_of_Html_Canvas'),
@@ -36,7 +36,7 @@ PointX: Number,
 PointY: Number
 ```
 
-Here the PointX and PointY keys represent the main coordinates of your canvas, where all the built shapes will have as start point, _O(0,0) in cartesian coordinates_. From now on, when we refer to start point of an isometric shape we will associate it with the above values.
+Here the `PointX` and `PointY` keys represent the main coordinates of your canvas, where all the built shapes will have as start point, _O(0,0) in cartesian coordinates_. From now on, when we refer to start point of an isometric shape we will associate it with the above values.
 
 Thereafter, all the operations available are accessed via methods of this instance.
 
