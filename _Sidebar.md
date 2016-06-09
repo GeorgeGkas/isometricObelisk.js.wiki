@@ -14,7 +14,4 @@
 [Appendix C - Examples Usage](https://github.com/GeorgeGks/isometricObelisk.js/wiki/Appendix-C)   
 
 ***
-[Contributions](https://github.com/GeorgeGks/isometricObelisk.js/wiki/Contributions)   
-
-***
 [End Of Line](https://github.com/GeorgeGks/isometricObelisk.js/wiki/End-Of-Line)   
