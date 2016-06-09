@@ -44,7 +44,7 @@ _isometric.slopeEast().position().color('custom', {
 ```
 	
 **Important**: _The above keys are not used in all of the primitives. Each one use some or all of them and each shape it defines them different. So the side of a slopeNorth primitive is not the same as the side of a slopeEast one._
-_To get a full illustrated reference on color-side matching on each primitive see [https://github.com/GeorgeGks/isometricObelisk.js/wiki/Appendix-B](Appendix B)._
+_To get a full illustrated reference on color-side matching on each primitive see [Appendix B](https://github.com/GeorgeGks/isometricObelisk.js/wiki/Appendix-B)._
 
 
 
