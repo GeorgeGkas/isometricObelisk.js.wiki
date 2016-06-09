@@ -31,7 +31,7 @@ var _isometric = new isometricObelisk({`
 Here we create an example class instance called `_isometric`. The constructor takes as parameter an object with the bellow keys:
 
 ```javascript
-canvasId: String('id_of_Html_Canvas'),
+canvasId: String('#id_of_Html_Canvas'),
 PointX: Number,
 PointY: Number
 ```
