@@ -1,6 +1,6 @@
 Last method that allows to define the style of your primitive is the `color()`. In this section we will talk about the isometricObelisk color system. As this one can turn out to be quite advance, we will divide it into two subsections that refer to basic and advance usage.
 
-###Basic
+### Basic
 
 To “paint” your object you should call the `color()` method. In it's simple form, the color method takes as parameter a string with RGB hex values - like `#ffffff`.
 Consider the bellow pyramid:
@@ -21,7 +21,7 @@ And now our shape is PINK!
 
 **Note**: _You just show the use of the last available method called `render()`. Please hang by until the next chapter to learn how to FINALLY render your object to canvas._
 
-###Advance
+### Advance
 
 ![slopeEast](https://raw.githubusercontent.com/GeorgeGks/isometricObelisk.js/master/assets/wiki_images/side-854365.png)
 
@@ -46,7 +46,5 @@ _isometric.slopeEast().position().color('custom', {
 **Important**: _The above keys are not used in all of the primitives. Each one use some or all of them and each shape it defines them different. So the side of a slopeNorth primitive is not the same as the side of a slopeEast one._
 _To get a full illustrated reference on color-side matching on each primitive see [Appendix B](https://github.com/GeorgeGks/isometricObelisk.js/wiki/Appendix-B)._
 
-
-
-###Default Value
+### Default Value
 The default value of color value for the method is `EEEEEE`.
